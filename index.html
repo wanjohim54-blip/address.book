@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Places I've Been - Address Book</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Places I've Been</h1>
+        
+        <button id="add-btn">+ Add New Place</button>
+
+        <div id="places-list"></div>
+
+        <!-- Modal -->
+        <div id="modal" class="modal">
+            <div class="modal-content">
+                <h2 id="modal-title">Add New Place</h2>
+                <form id="place-form">
+                    <input type="text" id="location" placeholder="Location (e.g. Nairobi, Kenya)" required>
+                    <input type="text" id="landmarks" placeholder="Landmarks">
+                    <input type="number" id="year" placeholder="Year Visited">
+                    <textarea id="notes" placeholder="Notes / Memories"></textarea>
+                    
+                    <div class="buttons">
+                        <button type="button" id="cancel-btn">Cancel</button>
+                        <button type="submit">Save Place</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
